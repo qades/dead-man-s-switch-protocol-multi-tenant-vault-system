@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, profile setup, and renders the dashboard with theme provider and toast notifications.",
+  "frontend/src/hooks/useQueries.ts": "Updated upload mutation to support recipient array parameter and convert recipient strings to Principal objects for backend compatibility.",
+  "frontend/src/components/Header.tsx": "Application header with branding, theme toggle, and logout functionality.",
+  "frontend/src/components/Footer.tsx": "Simple footer with attribution and caffeine.ai link.",
+  "frontend/src/components/ProfileSetup.tsx": "Updated onboarding flow with improved messaging emphasizing vetKeys encryption, local encryption before upload, and automatic guardian assignment with clearer explanations of the security benefits.",
+  "frontend/src/pages/LoginPage.tsx": "Enhanced landing page with visual flow diagram showing encryption process in a vertical layout, expanded \"How It Works\" section, new \"For the Curious\" deep-dive section with detailed cryptographic explanations, and improved trust-focused messaging emphasizing zero-knowledge security and privacy.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard page displaying status cards, check-in controls, and tabbed interface for vault and guardian management.",
+  "frontend/src/components/StatusCard.tsx": "Card component displaying current vault status, check-in countdown, file count, and guardian metrics.",
+  "frontend/src/components/CheckInCard.tsx": "Interactive card for performing regular check-ins and activating duress mode with confirmation dialog.",
+  "frontend/src/components/VaultManager.tsx": "Enhanced file upload with visual encryption status indicators showing local encryption progress, vetKeys branding on encrypted files, improved messaging emphasizing client-side encryption and zero-knowledge security throughout the upload and management flow.",
+  "frontend/src/components/GuardianManager.tsx": "Enhanced guardian network display with additional accordion item explaining vetKeys integration, improved descriptions emphasizing system-managed agents and cryptographic security guarantees.",
+  "frontend/src/index.css": "Refined OKLCH color system with subtle purple/blue hues (264° hue) for a trustworthy security-focused aesthetic in both light and dark modes."
+}
